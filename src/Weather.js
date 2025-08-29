@@ -54,21 +54,13 @@ export default function Weather() {
         >
           Jéssica Pintado
         </a>
-        , is{" "}
+        , and is{" "}
         <a
-          href="#"
+          href="https://github.com/jdmpintado/weather-react"
           target="_blank"
           rel="noreferrer"
         >
           open-sourced on GitHub
-        </a>{" "}
-        and is{" "}
-        <a
-          href="#"
-          target="_blank"
-          rel="noreferrer"
-        >
-          hosted on Netlify
         </a>
         .
       </p>
